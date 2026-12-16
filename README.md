@@ -46,4 +46,4 @@ Currently seeking an End-of-Studies Internship (PFE) in Cloud Computing, DevOps,
 
 - **Email:** adembenmansou99@gmail.com
 - **Location:** Tunisia
-- **GitHub:** [adembenmansour]([https://github.com/adembenmansour](https://industrial-machine-failure-prediction-enmi7y9fusfzwfhcrmjdzm.streamlit.app/))
+- **GitHub:** [adembenmansour](https://industrial-machine-failure-prediction-enmi7y9fusfzwfhcrmjdzm.streamlit.app/)
